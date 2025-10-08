@@ -1,0 +1,20 @@
+import java.util.*;
+
+public class AutoBoxUnboxSum {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        ArrayList<Integer> numbers = new ArrayList<>();
+        System.out.print("Enter numbers separated by space: ");
+        String input = sc.nextLine();
+        String[] parts = input.split(" ");
+        for (String s : parts) {
+            Integer num = Integer.parseInt(s);
+            numbers.add(num);
+        }
+        int sum = 0;
+        for (int n : numbers) {
+            sum += n;
+        }
+        System.out.println("Sum of numbers: " + sum);
+    }
+}
